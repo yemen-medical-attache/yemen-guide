@@ -1087,6 +1087,15 @@
   }
   .pdf-cta svg { width: 18px; height: 18px; stroke: #f3d999; flex-shrink: 0; }
 
+
+  /* ===== DESKTOP ===== */
+  @media (min-width: 900px) {
+    .app-shell { max-width: 1100px; }
+    .quick-grid { grid-template-columns: repeat(5, 1fr); }
+    #hospList, #labList { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; align-items: start; }
+    #hospList > *, #labList > * { margin: 0; }
+    .bottom-nav { max-width: 1100px; }
+  }
 </style>
 <meta name="theme-color" content="#0b2545">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -2009,5 +2018,6 @@ if (fmBtn) fmBtn.addEventListener("click", () => { fontScale -= 0.08; applyFontS
 if (fontScale !== 1) applyFontScale();
 
 </script>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});</script>
 </body>
 </html>
